@@ -1,24 +1,19 @@
 # Portfolio
 
-Source for my personal portfolio site, built with HTML, JavaScript and Tailwind CSS.
+Source of my portfolio site: [peterbredell.github.io/Portfolio](https://peterbredell.github.io/Portfolio/)
 
-## Features
-
-- Responsive layout
-- Light and dark themes that follow the system setting
-- Contact and project suggestion forms, using Web3Forms and hCaptcha
+Plain HTML and CSS, with no build step. It follows the system's light or dark setting.
 
 ## Run locally
 
 ```bash
 git clone https://github.com/PeterBredell/Portfolio.git
 cd Portfolio
-npm install
-npx @tailwindcss/cli -i src/input.css -o src/output.css --watch
+python -m http.server 8000
 ```
 
-Open `index.html` in a browser. To receive form submissions yourself, replace the Web3Forms access key in `index.html`.
+Open <http://localhost:8000>.
 
 ## License
 
-[MIT](LICENSE)
+The code is under the [MIT License](LICENSE). My photo is not. The typeface is Familjen Grotesk, under the [SIL Open Font License](fonts/OFL.txt).
